@@ -98,7 +98,7 @@ function GreetingCard({ onClose }) {
             <Gift size={18} />
           </div>
           <div className="card-content">
-            <span className="card-small">HEY PREM, IT'S YOUR DAY!!</span>
+            <span className="card-small">HEY PREM, IT'S YOUR DAY!</span>
             <h2>
               Happy
               <br />
