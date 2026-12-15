@@ -72,12 +72,16 @@ function GreetingCard({ onClose }) {
         <div className="card-photo-side">
           <img
             src={
-              page % 2 === 0
-                ? "/images/prem-portrait.webp"
-                : "/images/prem-casual.webp"
+              [
+                "/images/prem-portrait.webp",
+                "/images/prem-casual.webp",
+                "/images/prem3.webp",
+                "/images/prem4.webp",
+              ][page]
             }
-            alt="Prem Patel"
+            alt={`Prem Patel - Birthday Photo ${page + 1}`}
           />
+
           <div className="photo-sticker">
             THE
             <br />
@@ -85,7 +89,8 @@ function GreetingCard({ onClose }) {
             <br />
             LEGEND <Star size={15} fill="currentColor" />
           </div>
-          <span className="photo-index">PREM PATEL · 17.12</span>
+
+          <span className="photo-index">PREM PATEL · 0{page + 1}/04</span>
         </div>
         <div className="card-message-side">
           <div className="card-topline">
@@ -247,7 +252,7 @@ export default function App() {
               MAKE A<br />
               WISH!
             </span>
-            <Heart /> 
+            <Heart />
           </div>
           <div className="scribble">one of a kind</div>
         </div>
