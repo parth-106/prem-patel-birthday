@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #f4efdf;
+  color: #171817;
+  font-family: "DM Sans", sans-serif;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+::selection {
+  background: #f05b43;
+  color: #fff;
+}
